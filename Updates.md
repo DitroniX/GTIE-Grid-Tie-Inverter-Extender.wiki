@@ -1,5 +1,9 @@
 # Updates to the GTIE Grid-Tie Inverter Extender project
 
+<!-- ditronix-updates-introduction -->
+This page tracks updates to GTIE Grid-Tie Inverter Extender, including board revisions, releases and availability.
+<!-- /ditronix-updates-introduction -->
+
 [Back to the wiki home](Home)
 
 ## Latest updates
